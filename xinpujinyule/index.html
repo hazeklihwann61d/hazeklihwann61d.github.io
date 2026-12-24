@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新普金娱乐电影在线_影视在线播放_高清影库推荐</title>
+<meta name="description" content="新普金娱乐电影在线提供高清影视在线播放、电影推荐与影库速查，覆盖院线新片、经典老片、剧集与纪录片，随时畅享流畅观影体验。">
+<meta name="keywords" content="新普金娱乐电影在线,影视在线播放,高清影库,在线看电影">
+<link rel="canonical" href="https://www.xinpujin-entertainment.example/">
+<meta property="og:title" content="新普金娱乐电影在线_影视在线播放_高清影库推荐">
+<meta property="og:description" content="新普金娱乐电影在线提供高清影视在线播放、电影推荐与影库速查，覆盖院线新片、经典老片、剧集与纪录片。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4fd6;
+  --brand-deep:#1c2f86;
+  --accent:#e8a33d;
+  --ink:#1a1d26;
+  --muted:#5b6478;
+  --line:#dfe3ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(26,47,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#6f8cf0);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+nav.menu{display:flex;align-items:center;gap:.2rem}
+nav.menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+nav.menu a:hover{background:#eaeeff;color:var(--brand-deep)}
+nav.menu a.active{background:var(--brand);color:#fff}
+.toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.35rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#16224f 0%,#2740a8 55%,#3f63d8 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(232,163,61,.35),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.35;margin:0 0 1rem}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#d8e0ff;margin:0 0 1.6rem;max-width:34rem;font-size:1rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--accent);color:#231a05}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,163,61,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-shot{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-shot img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.stats b{display:block;font-size:1.5rem;color:var(--accent)}
+.stats small{color:#c3cdf5;font-size:.82rem;letter-spacing:.5px}
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  font-weight:800;margin-bottom:.5rem;text-transform:uppercase;
+}
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.55rem .9rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.toolbar input[type=search]{
+  flex:1 1 200px;min-width:140px;border:none;background:transparent;font-size:.95rem;
+  padding:.4rem .3rem;color:var(--ink);
+}
+.toolbar input[type=search]:focus{outline:none}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-tip{width:100%;font-size:.82rem;color:var(--muted);padding-top:.2rem}
+/* cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(26,47,120,.05);
+  transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(26,47,120,.16)}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0}
+.tag-row{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.72rem;color:var(--brand-deep);background:#e9eeff;border-radius:6px;padding:.1rem .5rem}
+.meta{font-size:.83rem;color:var(--muted)}
+.actions{
+  display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+  align-items:center;
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;
+  font-size:.82rem;padding:.35rem .65rem;color:var(--muted);transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#fff1e0;border-color:var(--accent);color:#a46a12;font-weight:700}
+.icon-btn.saved{background:#e9eeff;border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+/* detail / list */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.list-rows{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.list-rows li{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  display:flex;gap:.8rem;align-items:flex-start;transition:border-color .2s,transform .2s;
+}
+.list-rows li:hover{border-color:var(--brand);transform:translateX(4px)}
+.num{
+  flex:none;width:28px;height:28px;border-radius:8px;background:#e9eeff;color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.list-rows b{display:block;font-size:.98rem}
+.list-rows span{font-size:.85rem;color:var(--muted)}
+/* feature band */
+.band{
+  background:linear-gradient(120deg,#1c2f86,#2f4fd6);color:#fff;border-radius:22px;
+  padding:2.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;
+}
+.band h3{margin:.2rem 0 .4rem;font-size:1.05rem;color:#fff}
+.band p{margin:0;font-size:.88rem;color:#cdd8ff}
+.band .b-ico{
+  width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.16);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.4rem;
+}
+/* faq */
+.faq{display:grid;gap:.8rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;
+  transition:box-shadow .2s;
+}
+details[open]{box-shadow:var(--shadow);border-color:#c3cdf5}
+summary{
+  cursor:pointer;padding:.95rem 0;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+/* footer */
+footer.site{
+  background:#12183a;color:#b8c2e8;padding:3rem 0 1.5rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12183a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,79,214,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:98;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  body{font-size:15px}
+  .toggle{display:block}
+  nav.menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 1rem 1rem;gap:.1rem;
+    display:none;
+  }
+  nav.menu.open{display:flex}
+  nav.menu a{padding:.7rem .6rem;border-radius:10px}
+  .hero{padding:3rem 0}
+  .stats{gap:1.2rem}
+  section{padding:2.4rem 0}
+  .band{padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{border-radius:16px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"新普金娱乐电影在线",
+  "url":"https://www.xinpujin-entertainment.example/",
+  "description":"新普金娱乐电影在线提供高清影视在线播放、电影推荐与影库速查服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xinpujin-entertainment.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{"@type":"Organization","name":"新普金娱乐电影在线"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"新普金娱乐电影在线支持哪些设备播放？","acceptedAnswer":{"@type":"Answer","text":"支持手机、平板、桌面浏览器与电视投屏，页面会自动匹配清晰度。"}},
+    {"@type":"Question","name":"观看是否需要注册账号？","acceptedAnswer":{"@type":"Answer","text":"常规影片可直接浏览播放，收藏与观看记录需登录后同步。"}},
+    {"@type":"Question","name":"影库多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"影库按周更新，热门院线新片与剧集通常在上映后陆续补档。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot">普</span>新普金娱乐电影在线</a>
+    <button class="toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="menu" id="navMenu">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">在线影库</a>
+      <a href="#picker">本周推荐</a>
+      <a href="#feature">观影体验</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">HIGH DEFINITION CINEMA</span>
+        <h1>新普金娱乐电影在线，把<span>整个影库</span>装进浏览器</h1>
+        <p>从院线新片到经典老片，从华语剧集到海外纪录片，新普金娱乐电影在线以高清画质、稳定码流和清晰分类，陪你度过每一个想看电影的夜晚。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#library">进入在线影库</a>
+          <a class="btn btn-ghost" href="#picker">查看本周推荐</a>
+        </div>
+        <div class="stats">
+          <div><b>12,600+</b><small>影片剧集收录</small></div>
+          <div><b>4K / 1080P</b><small>多档清晰度</small></div>
+          <div><b>24h</b><small>持续更新补档</small></div>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="电影院内座无虚席的银幕放映现场，观众在暗场中观看影片" loading="eager" width="900" height="560">
+      </div>
+    </div>
+  </div>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">LIBRARY</span>
+        <h2>在线影库：一键检索，按题材与年份筛选</h2>
+        <p>在新普金娱乐电影在线的影库里输入片名或关键词，或直接点选下方标签，即可快速缩小范围。点击卡片上的按钮可以收藏、点赞，状态会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索片名、导演或题材，例如：悬疑、家庭、纪录片" aria-label="搜索影片">
+        <div class="chips" id="chips">
+          <button class="chip on" data-tag="全部">全部</button>
+          <button class="chip" data-tag="科幻">科幻</button>
+          <button class="chip" data-tag="剧情">剧情</button>
+          <button class="chip" data-tag="纪录片">纪录片</button>
+          <button class="chip" data-tag="动画">动画</button>
+          <button class="chip" data-tag="剧集">剧集</button>
+        </div>
+        <div class="result-tip" id="resultTip">共显示 6 部影片</div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="科幻" data-title="星海回声 科幻 太空 冒险">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="太空视角下的地球与星云，科幻电影《星海回声》的视觉风格参考图" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <h3>星海回声</h3>
+            <div class="tag-row"><span class="tag">科幻</span><span class="tag">冒险</span></div>
+            <p class="meta">2026 · 128分钟 · 4K修复版</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="128">♥ 128</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长街灯火 剧情 家庭 治愈">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="夜晚街道的温暖灯火，正对应剧情片《长街灯火》的家庭故事氛围" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <div class="tag-row"><span class="tag">剧情</span><span class="tag">家庭</span></div>
+            <p class="meta">2025 · 112分钟 · 1080P</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="96">♥ 96</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="山海之间 纪录片 自然 旅行">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=70" alt="群山与湖面交叠的自然风光，纪录片《山海之间》的取景地实拍" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <div class="tag-row"><span class="tag">纪录片</span><span class="tag">自然</span></div>
+            <p class="meta">2026 · 6集 · 4K HDR</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="215">♥ 215</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="纸风筝计划 动画 成长 冒险">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="影院座位间的胶片光束，动画电影《纸风筝计划》的放映场景示意" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <h3>纸风筝计划</h3>
+            <div class="tag-row"><span class="tag">动画</span><span class="tag">成长</span></div>
+            <p class="meta">2025 · 98分钟 · 1080P</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="74">♥ 74</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="城市信使 剧集 悬疑 都市">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70" alt="都市夜景中的高架桥车流，都市悬疑剧集《城市信使》的主视觉" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <h3>城市信使</h3>
+            <div class="tag-row"><span class="tag">剧集</span><span class="tag">悬疑</span></div>
+            <p class="meta">2026 · 24集 · 每周更新</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="163">♥ 163</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="冬日记事本 剧情 文艺 生活">
+          <img src="https://images.unsplash.com/photo-1458053688450-eef5d84d42ea?auto=format&fit=crop&w=600&q=70" alt="冬日窗边的逆光剪影，文艺剧情片《冬日记事本》的静谧氛围" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <h3>冬日记事本</h3>
+            <div class="tag-row"><span class="tag">剧情</span><span class="tag">文艺</span></div>
+            <p class="meta">2024 · 105分钟 · 1080P</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="58">♥ 58</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picker">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WEEKLY PICK</span>
+        <h2>本周推荐：新普金娱乐电影在线编辑精选</h2>
+        <p>编辑部结合近期热映节奏与观众口碑，整理出这份适合冬日观看的片单。每部都标注了适配的观看时段和推荐理由，方便你按心情挑片。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=900&q=70" alt="观众在影厅中专注观看电影银幕，体现新普金娱乐电影在线的观影氛围" loading="lazy" width="900" height="600" style="border-radius:18px;box-shadow:var(--shadow)">
+        </div>
+        <ul class="list-rows">
+          <li><span class="num">1</span><div><b>周末深夜：《星海回声》</b><span>硬核科幻外壳包裹亲情内核，适合关灯后沉浸式观看，音效层次尤其出色。</span></div></li>
+          <li><span class="num">2</span><div><b>家庭共赏：《长街灯火》</b><span>三代人一条街的生活切片，节奏舒缓，适合晚饭后全家一起看。</span></div></li>
+          <li><span class="num">3</span><div><b>通勤碎片时间：《山海之间》</b><span>单集二十分钟的自然纪录片，画质通透，随时能看一集。</span></div></li>
+          <li><span class="num">4</span><div><b>追更首选：《城市信使》</b><span>每周更新的悬疑剧集，线索铺设扎实，适合喜欢推理的观众。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">EXPERIENCE</span>
+        <h2>观影体验：流畅播放背后的四件小事</h2>
+        <p>新普金娱乐电影在线关注的是细节：起播速度、画质切换、跨端接续与字幕规范。这些看不见的地方，决定了一次观影是否舒服。</p>
+      </div>
+      <div class="band">
+        <div>
+          <div class="b-ico">⚡</div>
+          <h3>秒开起播</h3>
+          <p>预加载策略提前缓存关键片段，点击播放后几乎无等待，拖动进度条也能快速续播。</p>
+        </div>
+        <div>
+          <div class="b-ico">🎚</div>
+          <h3>自适应清晰度</h3>
+          <p>根据实时网络在 4K、1080P 与 720P 之间自动切换，弱网环境优先保证不断流。</p>
+        </div>
+        <div>
+          <div class="b-ico">📱</div>
+          <h3>跨端接续</h3>
+          <p>手机看到一半，换到平板或电视继续，观看进度与收藏列表自动同步。</p>
+        </div>
+        <div>
+          <div class="b-ico">💬</div>
+          <h3>字幕与音轨</h3>
+          <p>提供简体中文、双语字幕与多语言音轨选项，纪录片附带专业术语注释。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于新普金娱乐电影在线的使用说明</h2>
+        <p>点击问题即可展开答案，若仍有疑问可通过页脚信息与我们联系。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>新普金娱乐电影在线支持哪些设备播放？</summary>
+          <p>支持手机、平板、桌面浏览器以及电视投屏。页面会根据屏幕尺寸与网络状况自动匹配清晰度，横屏与竖屏都能正常播放。</p>
+        </details>
+        <details>
+          <summary>观看是否需要注册账号？</summary>
+          <p>常规影片可直接浏览播放。收藏片单、观看记录与续播进度需要在登录后同步，登录状态下收藏的影片会在所有设备间保持一致。</p>
+        </details>
+        <details>
+          <summary>影库多久更新一次？</summary>
+          <p>影库按周更新，院线新片与剧集通常在上映或首播后陆续补档。纪录片与动画专区会集中在每月初做一次专题整理。</p>
+        </details>
+        <details>
+          <summary>为什么有的影片清晰度标签不同？</summary>
+          <p>清晰度取决于片源本身的制作规格。标注 4K 的影片提供原始高码率版本，标注 1080P 的影片则经过稳定压缩，两者都能保证画面清晰。</p>
+        </details>
+        <details>
+          <summary>可以分享影片链接给朋友吗？</summary>
+          <p>可以。点击卡片上的收藏或分享按钮即可获得该影片的直达链接，链接在有效期内可以直接打开对应影片页面。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>新普金娱乐电影在线</h4>
+        <p style="margin:0;font-size:.88rem">一个专注高清影视在线播放与影库检索的观影入口，让找片、看片、收藏片单都变得简单顺手。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">在线影库</a></li>
+          <li><a href="#picker">本周推荐</a></li>
+          <li><a href="#feature">观影体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#library">科幻电影</a></li>
+          <li><a href="#library">家庭剧情片</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+          <li><a href="#library">都市悬疑剧集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮件：service@xinpujin-entertainment.example</li>
+          <li>工作时间：每日 09:00 - 21:00</li>
+          <li>版本更新：2026/12/24</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 新普金娱乐电影在线 · 高清影视在线播放平台</span>
+      <span>关键词导航：新普金娱乐电影在线 影视在线播放 高清影库</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tip = document.getElementById('resultTip');
+  var activeTag = '全部';
+  var keyword = '';
+
+  function filter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = card.getAttribute('data-title').toLowerCase();
+      var tag = card.getAttribute('data-tag');
+      var okTag = (activeTag === '全部') || tag === activeTag;
+      var okKey = keyword === '' || title.indexOf(keyword) > -1;
+      var show = okTag && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    tip.textContent = shown === 0 ? '没有匹配到影片，试试其他关键词或标签' : '共显示 ' + shown + ' 部影片';
+  }
+
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim().toLowerCase();
+    filter();
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      filter();
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count--;
+        btn.textContent = '♥ ' + count;
+      } else {
+        btn.classList.add('liked');
+        count++;
+        btn.textContent = '♥ ' + count;
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入片单，登录后可同步');
+      }
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  var navLinks = document.querySelectorAll('nav.menu a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+</html>
